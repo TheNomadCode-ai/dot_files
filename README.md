@@ -7,5 +7,5 @@ package aliases, fzf/zoxide support, and a cheatsheet (`cheat`).
 eza, fastfetch, fzf, zoxide, zsh-autosuggestions, zsh-syntax-highlighting
 
 ## Install
-    git clone https://github.com/TheNomadCode-ai/dotfiles.git ~/dotfiles
+    git clone https://github.com/TheNomadCode-ai/dot_files.git ~/dotfiles
     cd ~/dotfiles && ./install.sh
